@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+}
+
+body{
+    background: url(../imagens/fundo-madeira.jpg) center center/cover no-repeat fixed;
+    position: relative;
+    height: 100vh;
+}
+
+.iphone{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 90vh;
+}
+
+
+ul li{
+    text-align: right;
+}
+
+ul img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin: 7px;
+    box-shadow: 1px 1px 5px 2px #00000080;
+
+}
+
+ul img:hover{
+    transition: 0.8s;
+    border: 1px solid white;
+
+}
+
+iframe{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-height: 431px;
+    width: 243px;
+
+}
+
+@media screen {
+    
+}
